@@ -1,0 +1,19 @@
+{
+  "name": "gta6-cpa-short-en",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "remotion bundle src/Root.tsx build/bundle.js",
+    "render": "remotion render src/Root.tsx Gta6CpaShortEn out/video.mp4 --codec=h264"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242",
+    "@remotion/cli": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.7.2"
+  }
+}
